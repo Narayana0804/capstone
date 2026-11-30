@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+# Drive team notes and downloaded third-party PDFs
+drive_files/
+reference/
+# regenerable outputs (python run_pipeline.py)
+data/raw/
+data/processed/
+data/agent_runs/
+models/
+outputs/
+# large downloaded source files (re-fetched by scripts/build_mn_catalogue*.py)
+data/reference/mn_sources/
+# image packages fetched from the website (re-creatable)
+image_packages/

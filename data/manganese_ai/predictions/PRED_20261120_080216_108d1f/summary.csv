@@ -1,0 +1,2 @@
+prediction_id,site_name,lat,lon,status,calibrated_probability,verdict,estimated_grade_range,geology_lithology,lithology_lr,novelty_score,model_used
+PRED_20261120_080216_108d1f,birupura,22.9009,77.4014,UNCERTAIN,0.37906083865478674,Uncertain / Insufficient Evidence – Conflicting spectral or geological signals detected. Field inspection required.,<15 % Mn (Background crustal concentration),mafic volcanic,3.018550326348334,0.0769,Stacking Ensemble (Recommended)

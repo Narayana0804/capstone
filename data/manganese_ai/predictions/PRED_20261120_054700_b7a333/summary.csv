@@ -1,0 +1,2 @@
+prediction_id,site_name,lat,lon,status,calibrated_probability,verdict,estimated_grade_range,geology_lithology,lithology_lr,novelty_score,model_used
+PRED_20261120_054700_b7a333,Thar Desert,26.95,70.85,UNCERTAIN,0.5009545520602272,Uncertain / Insufficient Evidence – Conflicting spectral or geological signals detected. Field inspection required.,15–25 % Mn (Low-grade or disseminated manganiferous rock),sedimentary,0.747254359490275,0.1493,Random Forest

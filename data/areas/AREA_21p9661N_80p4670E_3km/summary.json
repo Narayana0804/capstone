@@ -1,0 +1,82 @@
+{
+  "area_id": "AREA_21p9661N_80p4670E_3km",
+  "name": "Ukwa Manganese Mine, Balaghat (MOIL)",
+  "created_at": "2026-11-17T12:51:27.546364+00:00",
+  "centre": {
+    "lat": 21.9661,
+    "lon": 80.467
+  },
+  "half_size_km": 3.0,
+  "grid": {
+    "crs": "EPSG:32644",
+    "width": 301,
+    "height": 301,
+    "resolution_m": 20.0,
+    "wgs84_bounds": [
+      80.43774384472164,
+      21.938805773711305,
+      80.49625190864222,
+      21.993380976213867
+    ]
+  },
+  "model_version": "d2-pu-ensemble-v2-no-abs-elevation",
+  "score_semantics": "percentile of the Bharweli reference score distribution (0-1); 0.97 = as high as Bharweli's top 3 %; model transfer, unvalidated",
+  "bharweli_reference": {
+    "target_threshold": 0.8982063719295765,
+    "known_working_mean_score": {
+      "surface_analogue": 0.9793392180778248,
+      "geologic_setting": 0.8636558658185508
+    },
+    "validation_verdict": "WEAK - does not generalise reliably between known workings; use as exploratory ranking only",
+    "best_mean_heldout_auc": {
+      "surface_analogue": 0.7125857791206122,
+      "geologic_setting": 0.5347356796783893
+    }
+  },
+  "results": {
+    "median_score": 0.6498831510543823,
+    "p99_score": 0.9606693983078003,
+    "fraction_above_bharweli_target_threshold": 0.08164369046699264,
+    "bharweli_fraction_above_threshold": 0.03,
+    "n_hotspots": 10,
+    "fraction_pixels_novel_ge3_features": 0.07813379543272149,
+    "most_out_of_range_features": {
+      "B02": 0.2547212503173254,
+      "B03": 0.15486584033288817,
+      "ferric_iron": 0.11613558349245594,
+      "B04": 0.05039679473736493,
+      "bsi": 0.04710764781845675,
+      "B05": 0.04215185262855818
+    }
+  },
+  "osm_quarries_found": 2,
+  "osm_manganese_workings_check": [],
+  "osm_error": null,
+  "reliability": "LOW - transfer of a WEAK model; treat hotspots as hypotheses only",
+  "how_much_manganese": "Not estimable from satellite data. Tonnage and grade need drillhole collar, survey and assay tables - upload them on the Resources page.",
+  "sources": [
+    {
+      "source_id": "SRC_COP_DEM_GLO30",
+      "provider": "Element84 Earth Search (AWS Open Data)",
+      "collection": "cop-dem-glo-30",
+      "window": null,
+      "n_items": 1
+    },
+    {
+      "source_id": "SRC_S2_L2A_Q4_2025",
+      "provider": "Element84 Earth Search (AWS Open Data)",
+      "collection": "sentinel-2-l2a",
+      "window": "2025-10-01/2025-12-31",
+      "n_items": 16
+    },
+    {
+      "source_id": "SRC_S1_RTC_Q4_2025",
+      "provider": "Microsoft Planetary Computer",
+      "collection": "sentinel-1-rtc",
+      "window": "2025-10-01/2025-12-31",
+      "n_items": 16
+    }
+  ],
+  "runtime_s": 81.0,
+  "input_mode": "public_archive"
+}

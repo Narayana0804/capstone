@@ -1,0 +1,2 @@
+prediction_id,site_name,lat,lon,status,calibrated_probability,verdict,estimated_grade_range,geology_lithology,lithology_lr,novelty_score,model_used
+PRED_20261129_164210_b69682,jalandhar,31.3285,75.5708,LOW_PROSPECTIVITY,0.29144331182408206,Low Prospectivity – Surface and geological signatures are consistent with barren country rock or unmineralized terrain.,<15 % Mn (Background crustal concentration),sedimentary,0.747254359490275,0.0769,Stacking Ensemble (Recommended)

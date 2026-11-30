@@ -1,0 +1,154 @@
+{
+  "area_id": "AREA_UP_18p3667N_83p4500E_3km_20261117125621",
+  "name": "Garbham Manganese Belt, Vizianagaram (AP)",
+  "created_at": "2026-11-17T12:56:59.637578+00:00",
+  "centre": {
+    "lat": 18.3667,
+    "lon": 83.45
+  },
+  "half_size_km": 3.0,
+  "grid": {
+    "crs": "EPSG:32644",
+    "width": 301,
+    "height": 301,
+    "resolution_m": 20.0,
+    "wgs84_bounds": [
+      83.42119593595447,
+      18.33922871922302,
+      83.4788962774847,
+      18.394322148065452
+    ]
+  },
+  "model_version": "d2-pu-ensemble-v2-no-abs-elevation",
+  "score_semantics": "percentile of the Bharweli reference score distribution (0-1); 0.97 = as high as Bharweli's top 3 %; model transfer, unvalidated",
+  "bharweli_reference": {
+    "target_threshold": 0.8982063719295765,
+    "known_working_mean_score": {
+      "surface_analogue": 0.9793392180778248,
+      "geologic_setting": 0.8636558658185508
+    },
+    "validation_verdict": "WEAK - does not generalise reliably between known workings; use as exploratory ranking only",
+    "best_mean_heldout_auc": {
+      "surface_analogue": 0.7125857791206122,
+      "geologic_setting": 0.5347356796783893
+    }
+  },
+  "results": {
+    "median_score": 0.6533526182174683,
+    "p99_score": 0.966059684753418,
+    "fraction_above_bharweli_target_threshold": 0.08251564552267635,
+    "bharweli_fraction_above_threshold": 0.03,
+    "n_hotspots": 10,
+    "fraction_pixels_novel_ge3_features": 0.09930353969602984,
+    "most_out_of_range_features": {
+      "B02": 0.25221575920795575,
+      "vh_vv_db": 0.08427059303981192,
+      "ferric_iron": 0.08020882771713336,
+      "ndvi": 0.07712939150782,
+      "B03": 0.06816701802408362,
+      "B04": 0.05584927318683017
+    }
+  },
+  "osm_quarries_found": 0,
+  "osm_manganese_workings_check": [],
+  "osm_error": null,
+  "reliability": "LOW - transfer of a WEAK model; treat hotspots as hypotheses only",
+  "how_much_manganese": "Not estimable from satellite data. Tonnage and grade need drillhole collar, survey and assay tables - upload them on the Resources page.",
+  "sources": [
+    {
+      "source_id": "USER_S2",
+      "provider": "user upload",
+      "collection": "Sentinel-2 (uploaded)",
+      "window": "2025-12-12",
+      "n_items": 1
+    },
+    {
+      "source_id": "USER_S1",
+      "provider": "user upload",
+      "collection": "Sentinel-1 (uploaded)",
+      "window": "2025-11-14",
+      "n_items": 1
+    },
+    {
+      "source_id": "USER_DEM",
+      "provider": "user upload",
+      "collection": "DEM (uploaded)",
+      "window": null,
+      "n_items": 1
+    }
+  ],
+  "runtime_s": 37.5,
+  "input_mode": "user_upload",
+  "upload_qc": {
+    "layers": {
+      "B02": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0,
+        "median": 0.0353
+      },
+      "B03": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0,
+        "median": 0.0608
+      },
+      "B04": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0,
+        "median": 0.0584
+      },
+      "B05": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0,
+        "median": 0.1108
+      },
+      "B08": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0,
+        "median": 0.2464
+      },
+      "B11": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0,
+        "median": 0.1977
+      },
+      "B12": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0,
+        "median": 0.1153
+      },
+      "VV": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "input_units": [
+          "linear"
+        ],
+        "coverage": 1.0,
+        "median_db": -7.57
+      },
+      "VH": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "input_units": [
+          "linear"
+        ],
+        "coverage": 1.0,
+        "median_db": -14.07
+      },
+      "DEM": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0
+      }
+    },
+    "warnings": [],
+    "n_files": 1,
+    "n_layers": 11
+  }
+}

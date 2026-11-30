@@ -1,0 +1,2 @@
+prediction_id,site_name,lat,lon,status,calibrated_probability,verdict,estimated_grade_range,geology_lithology,lithology_lr,novelty_score,model_used
+PRED_20261129_162824_8a5b66,nichroli,25.6504,78.3984,UNCERTAIN,0.19044992626944418,Uncertain / Surface Masked – Dense vegetative cover (NDVI = 0.71) obscures bedrock mineral outcrop from optical satellite sensors. Field exploration required.,<15 % Mn (Background crustal concentration),plutonic,0.8024557602022391,0.1231,Stacking Ensemble (Recommended)

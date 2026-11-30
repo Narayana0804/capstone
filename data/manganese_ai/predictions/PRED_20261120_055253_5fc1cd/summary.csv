@@ -1,0 +1,2 @@
+prediction_id,site_name,lat,lon,status,calibrated_probability,verdict,estimated_grade_range,geology_lithology,lithology_lr,novelty_score,model_used
+PRED_20261120_055253_5fc1cd,"Location (30.9000°N, 75.8500°E)",30.9,75.85,POTENTIAL_MANGANESE,0.950263918815428,Potential Manganese Mineralization Detected – Spectral absorption and geological indicators strongly resemble verified manganese-bearing ground.,35–50 % Mn (High-grade oxide zone characteristic),sedimentary,0.747254359490275,0.0,Stacking Ensemble (Recommended)

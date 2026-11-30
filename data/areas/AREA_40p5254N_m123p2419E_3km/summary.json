@@ -1,0 +1,83 @@
+{
+  "area_id": "AREA_40p5254N_m123p2419E_3km",
+  "name": "Two Sugar Pines, Trinity",
+  "created_at": "2026-11-20T09:30:03.319295+00:00",
+  "centre": {
+    "lat": 40.5254,
+    "lon": -123.2419
+  },
+  "half_size_km": 3.0,
+  "grid": {
+    "crs": "EPSG:32610",
+    "width": 301,
+    "height": 301,
+    "resolution_m": 20.0,
+    "wgs84_bounds": [
+      -123.27755530855198,
+      40.49827326336617,
+      -123.20628807848146,
+      40.55265562978919
+    ]
+  },
+  "model_version": "d2-pu-ensemble-v2-no-abs-elevation",
+  "score_semantics": "percentile of the Bharweli reference score distribution (0-1); 0.97 = as high as Bharweli's top 3 %; model transfer, unvalidated",
+  "bharweli_reference": {
+    "target_threshold": 0.8982063719295765,
+    "known_working_mean_score": {
+      "surface_analogue": 0.9793392180778248,
+      "geologic_setting": 0.8636558658185508
+    },
+    "validation_verdict": "WEAK - does not generalise reliably between known workings; use as exploratory ranking only",
+    "best_mean_heldout_auc": {
+      "surface_analogue": 0.7125857791206122,
+      "geologic_setting": 0.5347356796783893
+    }
+  },
+  "results": {
+    "median_score": 0.5560864806175232,
+    "p99_score": 0.8494530916213989,
+    "fraction_above_bharweli_target_threshold": 0.005827750245582278,
+    "bharweli_fraction_above_threshold": 0.03,
+    "n_hotspots": 10,
+    "fraction_pixels_novel_ge3_features": 0.8214037372655931,
+    "most_out_of_range_features": {
+      "B02": 0.8495932715974437,
+      "B03": 0.8242624253595435,
+      "B05": 0.6752684848953102,
+      "albedo": 0.5972561009260383,
+      "B04": 0.5524331961015883,
+      "ferric_iron": 0.5207999911700754
+    }
+  },
+  "osm_quarries_found": 0,
+  "osm_manganese_workings_check": [],
+  "osm_error": null,
+  "reliability": "VERY LOW - outside India. The model learned from one Indian deposit (Bharweli, Sausar belt); elsewhere it only measures similarity to that ground, and the satellite season it expects (Oct-Dec, post-monsoon) may not suit this place",
+  "how_much_manganese": "Not estimable from satellite data. Tonnage and grade need drillhole collar, survey and assay tables - upload them on the Resources page.",
+  "sources": [
+    {
+      "source_id": "SRC_COP_DEM_GLO30",
+      "provider": "Element84 Earth Search (AWS Open Data)",
+      "collection": "cop-dem-glo-30",
+      "window": null,
+      "n_items": 1
+    },
+    {
+      "source_id": "SRC_S2_L2A_Q4_2025",
+      "provider": "Element84 Earth Search (AWS Open Data)",
+      "collection": "sentinel-2-l2a",
+      "window": "2025-10-01/2025-12-31",
+      "n_items": 12
+    },
+    {
+      "source_id": "SRC_S1_RTC_Q4_2025",
+      "provider": "Microsoft Planetary Computer",
+      "collection": "sentinel-1-rtc",
+      "window": "2025-10-01/2025-12-31",
+      "n_items": 16
+    }
+  ],
+  "runtime_s": 128.6,
+  "input_mode": "public_archive",
+  "inside_training_country": false
+}

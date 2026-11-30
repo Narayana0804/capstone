@@ -1,0 +1,2 @@
+prediction_id,site_name,lat,lon,status,calibrated_probability,verdict,estimated_grade_range,geology_lithology,lithology_lr,novelty_score,model_used
+PRED_20261120_065319_5298b4,Thar Desert Sand Dunes,26.95,70.85,LOW_PROSPECTIVITY,0.15,Low Prospectivity – High surface albedo (0.32) directly contradicts dark manganese oxide mineral characteristics.,<15 % Mn (Background crustal concentration),sedimentary,0.747254359490275,0.1493,Stacking Ensemble (Recommended)

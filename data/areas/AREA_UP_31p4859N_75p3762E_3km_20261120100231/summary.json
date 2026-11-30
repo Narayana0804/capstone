@@ -1,0 +1,155 @@
+{
+  "area_id": "AREA_UP_31p4859N_75p3762E_3km_20261120100231",
+  "name": "t1",
+  "created_at": "2026-11-20T10:02:39.447140+00:00",
+  "centre": {
+    "lat": 31.4859,
+    "lon": 75.3762
+  },
+  "half_size_km": 3.0,
+  "grid": {
+    "crs": "EPSG:32643",
+    "width": 301,
+    "height": 301,
+    "resolution_m": 20.0,
+    "wgs84_bounds": [
+      75.34439851984831,
+      31.458599212741188,
+      75.40799719559733,
+      31.513099994982408
+    ]
+  },
+  "model_version": "d2-pu-ensemble-v2-no-abs-elevation",
+  "score_semantics": "percentile of the Bharweli reference score distribution (0-1); 0.97 = as high as Bharweli's top 3 %; model transfer, unvalidated",
+  "bharweli_reference": {
+    "target_threshold": 0.8982063719295765,
+    "known_working_mean_score": {
+      "surface_analogue": 0.9793392180778248,
+      "geologic_setting": 0.8636558658185508
+    },
+    "validation_verdict": "WEAK - does not generalise reliably between known workings; use as exploratory ranking only",
+    "best_mean_heldout_auc": {
+      "surface_analogue": 0.7125857791206122,
+      "geologic_setting": 0.5347356796783893
+    }
+  },
+  "results": {
+    "median_score": 0.533202052116394,
+    "p99_score": 0.9845342636108398,
+    "fraction_above_bharweli_target_threshold": 0.08140086754009337,
+    "bharweli_fraction_above_threshold": 0.03,
+    "n_hotspots": 10,
+    "fraction_pixels_novel_ge3_features": 0.7506539662917627,
+    "most_out_of_range_features": {
+      "bsi": 0.8245162856922109,
+      "ndvi": 0.7646825090230792,
+      "B08": 0.7413052836061412,
+      "ferrous_iron": 0.4224125561528018,
+      "clay_hydroxyl": 0.2760786304786923,
+      "B04": 0.2567962826017373
+    }
+  },
+  "osm_quarries_found": 0,
+  "osm_manganese_workings_check": [],
+  "osm_error": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter",
+  "reliability": "LOW - much of this ground is unlike Bharweli; scores are extrapolations",
+  "how_much_manganese": "Not estimable from satellite data. Tonnage and grade need drillhole collar, survey and assay tables - upload them on the Resources page.",
+  "sources": [
+    {
+      "source_id": "USER_S2",
+      "provider": "user upload",
+      "collection": "Sentinel-2 (uploaded)",
+      "window": "2026-02-15",
+      "n_items": 1
+    },
+    {
+      "source_id": "USER_S1",
+      "provider": "user upload",
+      "collection": "Sentinel-1 (uploaded)",
+      "window": "2026-01-02",
+      "n_items": 1
+    },
+    {
+      "source_id": "USER_DEM",
+      "provider": "user upload",
+      "collection": "DEM (uploaded)",
+      "window": null,
+      "n_items": 1
+    }
+  ],
+  "runtime_s": 7.0,
+  "input_mode": "user_upload",
+  "inside_training_country": true,
+  "upload_qc": {
+    "layers": {
+      "B02": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0,
+        "median": 0.0314
+      },
+      "B03": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0,
+        "median": 0.0568
+      },
+      "B04": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0,
+        "median": 0.0307
+      },
+      "B05": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0,
+        "median": 0.0948
+      },
+      "B08": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0,
+        "median": 0.4192
+      },
+      "B11": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0,
+        "median": 0.1443
+      },
+      "B12": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0,
+        "median": 0.0636
+      },
+      "VV": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "input_units": [
+          "linear"
+        ],
+        "coverage": 1.0,
+        "median_db": -8.45
+      },
+      "VH": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "input_units": [
+          "linear"
+        ],
+        "coverage": 1.0,
+        "median_db": -14.33
+      },
+      "DEM": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0
+      }
+    },
+    "warnings": [],
+    "n_files": 1,
+    "n_layers": 11
+  }
+}

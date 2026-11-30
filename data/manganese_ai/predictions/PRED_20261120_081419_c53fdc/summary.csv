@@ -1,0 +1,2 @@
+prediction_id,site_name,lat,lon,status,calibrated_probability,verdict,estimated_grade_range,geology_lithology,lithology_lr,novelty_score,model_used
+PRED_20261120_081419_c53fdc,koringa,16.8098,82.291,OUT_OF_DISTRIBUTION,0.2883820367877186,Out-of-Distribution – Location surface characteristics differ from model training sites. Predictions are unverified extrapolations.,<15 % Mn (Background crustal concentration),sedimentary,0.747254359490275,0.3846,Stacking Ensemble (Recommended)

@@ -1,0 +1,83 @@
+{
+  "area_id": "AREA_31p2516N_75p6987E_3km",
+  "name": "AREA_31p2516N_75p6987E_3km",
+  "created_at": "2026-11-29T16:44:10.083233+00:00",
+  "centre": {
+    "lat": 31.2516,
+    "lon": 75.6987
+  },
+  "half_size_km": 3.0,
+  "grid": {
+    "crs": "EPSG:32643",
+    "width": 301,
+    "height": 301,
+    "resolution_m": 20.0,
+    "wgs84_bounds": [
+      75.66692826199004,
+      31.22420854534789,
+      75.73054918720237,
+      31.278865825245905
+    ]
+  },
+  "model_version": "d2-pu-ensemble-v2-no-abs-elevation",
+  "score_semantics": "percentile of the Bharweli reference score distribution (0-1); 0.97 = as high as Bharweli's top 3 %; model transfer, unvalidated",
+  "bharweli_reference": {
+    "target_threshold": 0.8982063719295765,
+    "known_working_mean_score": {
+      "surface_analogue": 0.9793392180778248,
+      "geologic_setting": 0.8636558658185508
+    },
+    "validation_verdict": "WEAK - does not generalise reliably between known workings; use as exploratory ranking only",
+    "best_mean_heldout_auc": {
+      "surface_analogue": 0.7125857791206122,
+      "geologic_setting": 0.5347356796783893
+    }
+  },
+  "results": {
+    "median_score": 0.7875555753707886,
+    "p99_score": 0.9833242893218994,
+    "fraction_above_bharweli_target_threshold": 0.2500965773004713,
+    "bharweli_fraction_above_threshold": 0.03,
+    "n_hotspots": 10,
+    "fraction_pixels_novel_ge3_features": 0.06282491363229986,
+    "most_out_of_range_features": {
+      "clay_hydroxyl": 0.12398317899360935,
+      "oxide_dark_index": 0.11784638138651891,
+      "ferrous_iron": 0.04037483029988632,
+      "vh_vv_db": 0.03183187823533957,
+      "vh_db": 0.022858467345835035,
+      "sar_texture": 0.018697365371243144
+    }
+  },
+  "osm_quarries_found": 0,
+  "osm_manganese_workings_check": [],
+  "osm_error": null,
+  "reliability": "LOW - transfer of a WEAK model; treat hotspots as hypotheses only",
+  "how_much_manganese": "Not estimable from satellite data. Tonnage and grade need drillhole collar, survey and assay tables - upload them on the Resources page.",
+  "sources": [
+    {
+      "source_id": "SRC_COP_DEM_GLO30",
+      "provider": "Element84 Earth Search (AWS Open Data)",
+      "collection": "cop-dem-glo-30",
+      "window": null,
+      "n_items": 1
+    },
+    {
+      "source_id": "SRC_S2_L2A_Q4_2025",
+      "provider": "Element84 Earth Search (AWS Open Data)",
+      "collection": "sentinel-2-l2a",
+      "window": "2025-10-01/2025-12-31",
+      "n_items": 18
+    },
+    {
+      "source_id": "SRC_S1_RTC_Q4_2025",
+      "provider": "Microsoft Planetary Computer",
+      "collection": "sentinel-1-rtc",
+      "window": "2025-10-01/2025-12-31",
+      "n_items": 15
+    }
+  ],
+  "runtime_s": 397.7,
+  "input_mode": "public_archive",
+  "inside_training_country": true
+}

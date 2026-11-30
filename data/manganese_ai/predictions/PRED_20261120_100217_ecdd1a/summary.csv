@@ -1,0 +1,2 @@
+prediction_id,site_name,lat,lon,status,calibrated_probability,verdict,estimated_grade_range,geology_lithology,lithology_lr,novelty_score,model_used
+PRED_20261120_100217_ecdd1a,t1,31.4859,75.3762,UNCERTAIN,0.3217532559617964,Uncertain / Surface Masked – Dense vegetative cover (NDVI = 0.81) obscures bedrock mineral outcrop from optical satellite sensors. Field exploration required.,<15 % Mn (Background crustal concentration),sedimentary,0.747254359490275,0.1231,Stacking Ensemble (Recommended)

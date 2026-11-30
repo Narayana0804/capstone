@@ -1,0 +1,2 @@
+prediction_id,site_name,lat,lon,status,calibrated_probability,verdict,estimated_grade_range,geology_lithology,lithology_lr,novelty_score,model_used
+PRED_20261120_080218_8f23dd,odisha,22.1849,85.4293,UNCERTAIN,0.40842333560843896,Uncertain / Insufficient Evidence – Conflicting spectral or geological signals detected. Field inspection required.,15–25 % Mn (Low-grade or disseminated manganiferous rock),metamorphic,0.8474677854360204,0.0769,Stacking Ensemble (Recommended)

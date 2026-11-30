@@ -1,0 +1,155 @@
+{
+  "area_id": "AREA_UP_16p8098N_82p2910E_3km_20261118074051",
+  "name": "koringa",
+  "created_at": "2026-11-18T07:41:37.702273+00:00",
+  "centre": {
+    "lat": 16.8098,
+    "lon": 82.291
+  },
+  "half_size_km": 3.0,
+  "grid": {
+    "crs": "EPSG:32644",
+    "width": 301,
+    "height": 301,
+    "resolution_m": 20.0,
+    "wgs84_bounds": [
+      82.26261703010526,
+      16.78248491613817,
+      82.31947005942904,
+      16.837244699812125
+    ]
+  },
+  "model_version": "d2-pu-ensemble-v2-no-abs-elevation",
+  "score_semantics": "percentile of the Bharweli reference score distribution (0-1); 0.97 = as high as Bharweli's top 3 %; model transfer, unvalidated",
+  "bharweli_reference": {
+    "target_threshold": 0.8982063719295765,
+    "known_working_mean_score": {
+      "surface_analogue": 0.9793392180778248,
+      "geologic_setting": 0.8636558658185508
+    },
+    "validation_verdict": "WEAK - does not generalise reliably between known workings; use as exploratory ranking only",
+    "best_mean_heldout_auc": {
+      "surface_analogue": 0.7125857791206122,
+      "geologic_setting": 0.5347356796783893
+    }
+  },
+  "results": {
+    "median_score": 0.643887996673584,
+    "p99_score": 0.9642654657363892,
+    "fraction_above_bharweli_target_threshold": 0.02881898454746137,
+    "bharweli_fraction_above_threshold": 0.03,
+    "n_hotspots": 10,
+    "fraction_pixels_novel_ge3_features": 0.9549116997792495,
+    "most_out_of_range_features": {
+      "B12": 0.9354525386313466,
+      "B02": 0.9242825607064018,
+      "bsi": 0.9145253863134658,
+      "ndvi": 0.8903752759381899,
+      "B04": 0.8881346578366446,
+      "ferrous_iron": 0.8680905077262693
+    }
+  },
+  "osm_quarries_found": 0,
+  "osm_manganese_workings_check": [],
+  "osm_error": null,
+  "reliability": "LOW - much of this ground is unlike Bharweli; scores are extrapolations",
+  "how_much_manganese": "Not estimable from satellite data. Tonnage and grade need drillhole collar, survey and assay tables - upload them on the Resources page.",
+  "sources": [
+    {
+      "source_id": "USER_S2",
+      "provider": "user upload",
+      "collection": "Sentinel-2 (uploaded)",
+      "window": "2026-02-08",
+      "n_items": 1
+    },
+    {
+      "source_id": "USER_S1",
+      "provider": "user upload",
+      "collection": "Sentinel-1 (uploaded)",
+      "window": "2026-01-01",
+      "n_items": 1
+    },
+    {
+      "source_id": "USER_DEM",
+      "provider": "user upload",
+      "collection": "DEM (uploaded)",
+      "window": null,
+      "n_items": 1
+    }
+  ],
+  "runtime_s": 45.1,
+  "input_mode": "user_upload",
+  "inside_training_country": true,
+  "upload_qc": {
+    "layers": {
+      "B02": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0,
+        "median": 0.0167
+      },
+      "B03": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0,
+        "median": 0.0477
+      },
+      "B04": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0,
+        "median": 0.0204
+      },
+      "B05": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0,
+        "median": 0.0843
+      },
+      "B08": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0,
+        "median": 0.3003
+      },
+      "B11": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0,
+        "median": 0.0986
+      },
+      "B12": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0,
+        "median": 0.0385
+      },
+      "VV": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "input_units": [
+          "linear"
+        ],
+        "coverage": 1.0,
+        "median_db": -7.11
+      },
+      "VH": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "input_units": [
+          "linear"
+        ],
+        "coverage": 1.0,
+        "median_db": -12.88
+      },
+      "DEM": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0
+      }
+    },
+    "warnings": [],
+    "n_files": 1,
+    "n_layers": 11
+  }
+}

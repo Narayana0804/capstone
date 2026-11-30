@@ -1,0 +1,2 @@
+prediction_id,site_name,lat,lon,status,calibrated_probability,verdict,estimated_grade_range,geology_lithology,lithology_lr,novelty_score,model_used
+PRED_20261120_055116_97af84,Thar Desert Sand Dunes,26.95,70.85,POTENTIAL_MANGANESE,0.9294211150374468,Potential Manganese Mineralization Detected – Spectral absorption and geological indicators strongly resemble verified manganese-bearing ground.,35–50 % Mn (High-grade oxide zone characteristic),sedimentary,0.747254359490275,0.1493,Stacking Ensemble (Recommended)

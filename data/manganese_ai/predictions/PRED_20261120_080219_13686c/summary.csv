@@ -1,0 +1,2 @@
+prediction_id,site_name,lat,lon,status,calibrated_probability,verdict,estimated_grade_range,geology_lithology,lithology_lr,novelty_score,model_used
+PRED_20261120_080219_13686c,vijaynagaram,18.126,83.2324,UNCERTAIN,0.35,Uncertain / Surface Masked – Dense vegetative cover (NDVI = 0.62) obscures bedrock mineral outcrop from optical satellite sensors. Field exploration required.,<15 % Mn (Background crustal concentration),metamorphic,0.8474677854360204,0.0769,Stacking Ensemble (Recommended)

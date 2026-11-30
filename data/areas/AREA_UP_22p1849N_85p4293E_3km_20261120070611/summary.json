@@ -1,0 +1,155 @@
+{
+  "area_id": "AREA_UP_22p1849N_85p4293E_3km_20261120070611",
+  "name": "odisha",
+  "created_at": "2026-11-20T07:06:48.493004+00:00",
+  "centre": {
+    "lat": 22.1849,
+    "lon": 85.4293
+  },
+  "half_size_km": 3.0,
+  "grid": {
+    "crs": "EPSG:32645",
+    "width": 301,
+    "height": 301,
+    "resolution_m": 20.0,
+    "wgs84_bounds": [
+      85.39982944001619,
+      22.157421743361702,
+      85.45880936123568,
+      22.21235097053102
+    ]
+  },
+  "model_version": "d2-pu-ensemble-v2-no-abs-elevation",
+  "score_semantics": "percentile of the Bharweli reference score distribution (0-1); 0.97 = as high as Bharweli's top 3 %; model transfer, unvalidated",
+  "bharweli_reference": {
+    "target_threshold": 0.8982063719295765,
+    "known_working_mean_score": {
+      "surface_analogue": 0.9793392180778248,
+      "geologic_setting": 0.8636558658185508
+    },
+    "validation_verdict": "WEAK - does not generalise reliably between known workings; use as exploratory ranking only",
+    "best_mean_heldout_auc": {
+      "surface_analogue": 0.7125857791206122,
+      "geologic_setting": 0.5347356796783893
+    }
+  },
+  "results": {
+    "median_score": 0.7307736873626709,
+    "p99_score": 0.9727303385734558,
+    "fraction_above_bharweli_target_threshold": 0.18462268628381584,
+    "bharweli_fraction_above_threshold": 0.03,
+    "n_hotspots": 10,
+    "fraction_pixels_novel_ge3_features": 0.09211818854096533,
+    "most_out_of_range_features": {
+      "bsi": 0.24692884184501274,
+      "ferric_iron": 0.1530446683811437,
+      "ferrous_iron": 0.05267050032560347,
+      "clay_hydroxyl": 0.0521738170660368,
+      "B03": 0.05020915883930641,
+      "vh_vv_db": 0.04941446562399974
+    }
+  },
+  "osm_quarries_found": 3,
+  "osm_manganese_workings_check": [],
+  "osm_error": null,
+  "reliability": "LOW - transfer of a WEAK model; treat hotspots as hypotheses only",
+  "how_much_manganese": "Not estimable from satellite data. Tonnage and grade need drillhole collar, survey and assay tables - upload them on the Resources page.",
+  "sources": [
+    {
+      "source_id": "USER_S2",
+      "provider": "user upload",
+      "collection": "Sentinel-2 (uploaded)",
+      "window": "2026-03-27",
+      "n_items": 1
+    },
+    {
+      "source_id": "USER_S1",
+      "provider": "user upload",
+      "collection": "Sentinel-1 (uploaded)",
+      "window": "2025-12-27",
+      "n_items": 1
+    },
+    {
+      "source_id": "USER_DEM",
+      "provider": "user upload",
+      "collection": "DEM (uploaded)",
+      "window": null,
+      "n_items": 1
+    }
+  ],
+  "runtime_s": 36.6,
+  "input_mode": "user_upload",
+  "inside_training_country": true,
+  "upload_qc": {
+    "layers": {
+      "B02": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0,
+        "median": 0.04
+      },
+      "B03": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0,
+        "median": 0.0582
+      },
+      "B04": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0,
+        "median": 0.0736
+      },
+      "B05": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0,
+        "median": 0.1106
+      },
+      "B08": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0,
+        "median": 0.1647
+      },
+      "B11": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0,
+        "median": 0.1921
+      },
+      "B12": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0,
+        "median": 0.1492
+      },
+      "VV": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "input_units": [
+          "linear"
+        ],
+        "coverage": 1.0,
+        "median_db": -7.19
+      },
+      "VH": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "input_units": [
+          "linear"
+        ],
+        "coverage": 1.0,
+        "median_db": -14.39
+      },
+      "DEM": {
+        "source": "uploaded",
+        "n_scenes": 1,
+        "coverage": 1.0
+      }
+    },
+    "warnings": [],
+    "n_files": 1,
+    "n_layers": 11
+  }
+}

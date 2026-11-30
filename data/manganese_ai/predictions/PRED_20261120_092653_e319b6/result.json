@@ -1,0 +1,126 @@
+{
+  "prediction_id": "PRED_20261120_092653_e319b6",
+  "site_name": "Location (21.6880\u00b0N, 79.7150\u00b0E)",
+  "lat": 21.688,
+  "lon": 79.715,
+  "radius_km": 1.5,
+  "status": "POTENTIAL_MANGANESE",
+  "calibrated_probability": 0.7,
+  "verdict": "Potential Manganese Mineralization Detected \u2013 Spectral absorption and geological indicators strongly resemble verified manganese-bearing ground.",
+  "confidence": 0.72,
+  "estimated_grade_range": "25\u201335 % Mn (Medium-grade gondite / braunite protore)",
+  "geology_formation": "Mapped lithology: unknown (Macrostrat world geological units)",
+  "lithology_class": "unknown",
+  "lithology_favorability_lr": 1.0,
+  "targets": [
+    {
+      "target_id": "PRED_20261120_092653_e319b6_T01",
+      "lat": 21.688,
+      "lon": 79.715,
+      "priority": "HIGH",
+      "probability": 0.7,
+      "area_ha": 113.1,
+      "evidence_summary": "Coincident low albedo, elevated ferric iron ratio, and Sausar braunite spectral angle match."
+    },
+    {
+      "target_id": "PRED_20261120_092653_e319b6_T02",
+      "lat": 21.691,
+      "lon": 79.72,
+      "priority": "MODERATE",
+      "probability": 0.616,
+      "area_ha": 44.2,
+      "evidence_summary": "Structural lineament strike extension with moderate dark-oxide index."
+    }
+  ],
+  "area_statistics": {
+    "high_priority_pct": 32.5,
+    "moderate_priority_pct": 45.0,
+    "low_priority_pct": 18.0,
+    "uncertain_pct": 4.5
+  },
+  "spectral_evidence": [
+    "Elevated ferric iron ratio (1.50): strong Fe3+ oxide supergene association",
+    "Positive dark-oxide index (0.186): diagnostic visible-SWIR absorption slope",
+    "High bare-soil index (0.14): unmasked mineralized rock outcrop",
+    "High SAM similarity (89.9%, angle 9.1\u00b0): tight match to Sausar braunite ore",
+    "Positive CEM matched-filter detection (1.109): target ore response exceeds background"
+  ],
+  "geological_evidence": [
+    "Elevated lineament density (0.17): prominent fault/fracture structural control"
+  ],
+  "disagreeing_evidence": [],
+  "novelty_score": 0.0769,
+  "out_of_distribution": false,
+  "ood_warning": null,
+  "step_scores": {
+    "step1_band_ratios": {
+      "albedo": 0.1603,
+      "ferric_iron": 1.499,
+      "oxide_dark_index": 0.1862,
+      "clay_hydroxyl": 1.412,
+      "bare_soil_index": 0.145
+    },
+    "step2_pca_loadings": {
+      "pca_comp_1": 0.467,
+      "pca_comp_2": 0.295,
+      "pca_comp_3": 0.219
+    },
+    "step3_sam_endmembers": {
+      "braunite_ore_similarity": 0.8992,
+      "braunite_ore_angle_deg": 9.07,
+      "pyrolusite_similarity": 0.917,
+      "manganite_similarity": 0.8912
+    },
+    "step4_cem_matched_filter": {
+      "cem_detection_score": 1.1091
+    },
+    "step5_geology_structure": {
+      "lithology_class": "unknown",
+      "likelihood_ratio": 1.0,
+      "lineament_density": 0.168,
+      "slope_deg": 2.6
+    }
+  },
+  "shap_top_features": [
+    {
+      "feature": "B02__contrast",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B02__mean",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B02__p10",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B02__p90",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B02__std",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B03__contrast",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B03__mean",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B03__p10",
+      "importance": 0.0154
+    }
+  ],
+  "model_used": "Stacking Ensemble (Recommended)",
+  "dataset_version": "d6-manganese-ai-v2.0",
+  "downloads": {
+    "geojson": "/v1/manganese/prediction/PRED_20261120_092653_e319b6/targets.geojson",
+    "csv": "/v1/manganese/prediction/PRED_20261120_092653_e319b6/summary.csv",
+    "json": "/v1/manganese/prediction/PRED_20261120_092653_e319b6"
+  },
+  "created_at": "2026-11-20T09:26:53.310637+00:00"
+}

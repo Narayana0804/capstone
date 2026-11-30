@@ -1,0 +1,83 @@
+{
+  "area_id": "AREA_21p7672N_79p8088E_3km",
+  "name": "katangi",
+  "created_at": "2026-11-19T09:23:56.360007+00:00",
+  "centre": {
+    "lat": 21.7672,
+    "lon": 79.8088
+  },
+  "half_size_km": 3.0,
+  "grid": {
+    "crs": "EPSG:32644",
+    "width": 301,
+    "height": 301,
+    "resolution_m": 20.0,
+    "wgs84_bounds": [
+      79.77939377839874,
+      21.739758374423534,
+      79.83805702982873,
+      21.794555515851467
+    ]
+  },
+  "model_version": "d2-pu-ensemble-v2-no-abs-elevation",
+  "score_semantics": "percentile of the Bharweli reference score distribution (0-1); 0.97 = as high as Bharweli's top 3 %; model transfer, unvalidated",
+  "bharweli_reference": {
+    "target_threshold": 0.8982063719295765,
+    "known_working_mean_score": {
+      "surface_analogue": 0.9793392180778248,
+      "geologic_setting": 0.8636558658185508
+    },
+    "validation_verdict": "WEAK - does not generalise reliably between known workings; use as exploratory ranking only",
+    "best_mean_heldout_auc": {
+      "surface_analogue": 0.7125857791206122,
+      "geologic_setting": 0.5347356796783893
+    }
+  },
+  "results": {
+    "median_score": 0.7984597086906433,
+    "p99_score": 0.971821665763855,
+    "fraction_above_bharweli_target_threshold": 0.22992019955629628,
+    "bharweli_fraction_above_threshold": 0.03,
+    "n_hotspots": 10,
+    "fraction_pixels_novel_ge3_features": 0.032979768435226986,
+    "most_out_of_range_features": {
+      "ferrous_iron": 0.02718513040694915,
+      "B12": 0.026942307480049887,
+      "albedo": 0.024480965993752827,
+      "B11": 0.023233739141952075,
+      "vh_vv_db": 0.02116974426330835,
+      "vv_db": 0.01688723082526683
+    }
+  },
+  "osm_quarries_found": 0,
+  "osm_manganese_workings_check": [],
+  "osm_error": null,
+  "reliability": "LOW - transfer of a WEAK model; treat hotspots as hypotheses only",
+  "how_much_manganese": "Not estimable from satellite data. Tonnage and grade need drillhole collar, survey and assay tables - upload them on the Resources page.",
+  "sources": [
+    {
+      "source_id": "SRC_COP_DEM_GLO30",
+      "provider": "Element84 Earth Search (AWS Open Data)",
+      "collection": "cop-dem-glo-30",
+      "window": null,
+      "n_items": 1
+    },
+    {
+      "source_id": "SRC_S2_L2A_Q4_2025",
+      "provider": "Element84 Earth Search (AWS Open Data)",
+      "collection": "sentinel-2-l2a",
+      "window": "2025-10-01/2025-12-31",
+      "n_items": 15
+    },
+    {
+      "source_id": "SRC_S1_RTC_Q4_2025",
+      "provider": "Microsoft Planetary Computer",
+      "collection": "sentinel-1-rtc",
+      "window": "2025-10-01/2025-12-31",
+      "n_items": 8
+    }
+  ],
+  "runtime_s": 177.8,
+  "input_mode": "public_archive",
+  "inside_training_country": true
+}

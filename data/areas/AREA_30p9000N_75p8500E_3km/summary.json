@@ -1,0 +1,83 @@
+{
+  "area_id": "AREA_30p9000N_75p8500E_3km",
+  "name": "CONTROL no-Mn: Punjab alluvial plain (Ludhiana)",
+  "created_at": "2026-11-17T17:45:00.345659+00:00",
+  "centre": {
+    "lat": 30.9,
+    "lon": 75.85
+  },
+  "half_size_km": 3.0,
+  "grid": {
+    "crs": "EPSG:32643",
+    "width": 301,
+    "height": 301,
+    "resolution_m": 20.0,
+    "wgs84_bounds": [
+      75.81825355054485,
+      30.872641651724635,
+      75.88171991562231,
+      30.9273701205994
+    ]
+  },
+  "model_version": "d2-pu-ensemble-v2-no-abs-elevation",
+  "score_semantics": "percentile of the Bharweli reference score distribution (0-1); 0.97 = as high as Bharweli's top 3 %; model transfer, unvalidated",
+  "bharweli_reference": {
+    "target_threshold": 0.8982063719295765,
+    "known_working_mean_score": {
+      "surface_analogue": 0.9793392180778248,
+      "geologic_setting": 0.8636558658185508
+    },
+    "validation_verdict": "WEAK - does not generalise reliably between known workings; use as exploratory ranking only",
+    "best_mean_heldout_auc": {
+      "surface_analogue": 0.7125857791206122,
+      "geologic_setting": 0.5347356796783893
+    }
+  },
+  "results": {
+    "median_score": 0.8814512491226196,
+    "p99_score": 0.9856048822402954,
+    "fraction_above_bharweli_target_threshold": 0.43401286961512564,
+    "bharweli_fraction_above_threshold": 0.03,
+    "n_hotspots": 10,
+    "fraction_pixels_novel_ge3_features": 0.3986600589397468,
+    "most_out_of_range_features": {
+      "ndvi": 0.42248981799317886,
+      "oxide_dark_index": 0.41420072626129956,
+      "clay_hydroxyl": 0.399123629982009,
+      "vh_db": 0.15902694230748005,
+      "vv_db": 0.15130075826977626,
+      "vh_vv_db": 0.14850829461043477
+    }
+  },
+  "osm_quarries_found": 0,
+  "osm_manganese_workings_check": [],
+  "osm_error": null,
+  "reliability": "LOW - much of this ground is unlike Bharweli; scores are extrapolations",
+  "how_much_manganese": "Not estimable from satellite data. Tonnage and grade need drillhole collar, survey and assay tables - upload them on the Resources page.",
+  "sources": [
+    {
+      "source_id": "SRC_COP_DEM_GLO30",
+      "provider": "Element84 Earth Search (AWS Open Data)",
+      "collection": "cop-dem-glo-30",
+      "window": null,
+      "n_items": 1
+    },
+    {
+      "source_id": "SRC_S2_L2A_Q4_2025",
+      "provider": "Element84 Earth Search (AWS Open Data)",
+      "collection": "sentinel-2-l2a",
+      "window": "2025-10-01/2025-12-31",
+      "n_items": 18
+    },
+    {
+      "source_id": "SRC_S1_RTC_Q4_2025",
+      "provider": "Microsoft Planetary Computer",
+      "collection": "sentinel-1-rtc",
+      "window": "2025-10-01/2025-12-31",
+      "n_items": 15
+    }
+  ],
+  "runtime_s": 145.5,
+  "input_mode": "public_archive",
+  "inside_training_country": true
+}

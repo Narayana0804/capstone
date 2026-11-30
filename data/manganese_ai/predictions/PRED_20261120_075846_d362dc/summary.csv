@@ -1,0 +1,2 @@
+prediction_id,site_name,lat,lon,status,calibrated_probability,verdict,estimated_grade_range,geology_lithology,lithology_lr,novelty_score,model_used
+PRED_20261120_075846_d362dc,Bharweli,21.848,80.226,LOW_PROSPECTIVITY,0.22,"Low Prospectivity – Absence of diagnostic manganese oxide absorption (dark oxide index = 0.115, ferric iron = 1.31). Spectral response consistent with agricultural soil or country rock.",<15 % Mn (Background crustal concentration),sedimentary+volcanic,1.7951039570757878,0.0769,Stacking Ensemble (Recommended)

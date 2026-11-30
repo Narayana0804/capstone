@@ -1,0 +1,2 @@
+prediction_id,site_name,lat,lon,status,calibrated_probability,verdict,estimated_grade_range,geology_lithology,lithology_lr,novelty_score,model_used
+PRED_20261129_165303_acb75d,"Location (21.8480°N, 80.2260°E)",21.848,80.226,POTENTIAL_MANGANESE,0.7490906650136837,Potential Manganese Mineralization Detected – Spectral absorption and geological indicators strongly resemble verified manganese-bearing ground.,25–35 % Mn (Medium-grade gondite / braunite protore),sedimentary+volcanic,1.7951039570757878,0.0769,Stacking Ensemble (Recommended)

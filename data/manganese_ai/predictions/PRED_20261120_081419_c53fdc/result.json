@@ -1,0 +1,103 @@
+{
+  "prediction_id": "PRED_20261120_081419_c53fdc",
+  "site_name": "koringa",
+  "lat": 16.8098,
+  "lon": 82.291,
+  "radius_km": 3.0,
+  "status": "OUT_OF_DISTRIBUTION",
+  "calibrated_probability": 0.2884,
+  "verdict": "Out-of-Distribution \u2013 Location surface characteristics differ from model training sites. Predictions are unverified extrapolations.",
+  "confidence": 0.35,
+  "estimated_grade_range": "<15 % Mn (Background crustal concentration)",
+  "geology_formation": "Mapped lithology: sedimentary (Macrostrat world geological units)",
+  "lithology_class": "sedimentary",
+  "lithology_favorability_lr": 0.75,
+  "targets": [],
+  "area_statistics": {
+    "high_priority_pct": 0.0,
+    "moderate_priority_pct": 0.0,
+    "low_priority_pct": 10.0,
+    "uncertain_pct": 90.0
+  },
+  "spectral_evidence": [
+    "Multi-band spectral envelope matches trained baseline"
+  ],
+  "geological_evidence": [
+    "Terrain and rock units within neutral exploration parameters"
+  ],
+  "disagreeing_evidence": [],
+  "novelty_score": 0.3846,
+  "out_of_distribution": true,
+  "ood_warning": "Warning: 25 features fall outside the 1st\u201399th percentiles of training sites. The model is extrapolating beyond its familiar distribution.",
+  "step_scores": {
+    "step1_band_ratios": {
+      "albedo": 0.0835,
+      "ferric_iron": 1.243,
+      "oxide_dark_index": 0.1811,
+      "clay_hydroxyl": 2.477,
+      "bare_soil_index": -0.474
+    },
+    "step2_pca_loadings": {
+      "pca_comp_1": 0.249,
+      "pca_comp_2": 0.547,
+      "pca_comp_3": 0.135
+    },
+    "step3_sam_endmembers": {
+      "braunite_ore_similarity": 0.6364,
+      "braunite_ore_angle_deg": 32.73,
+      "pyrolusite_similarity": 0.6167,
+      "manganite_similarity": 0.64
+    },
+    "step4_cem_matched_filter": {
+      "cem_detection_score": 0.649
+    },
+    "step5_geology_structure": {
+      "lithology_class": "sedimentary",
+      "likelihood_ratio": 0.75,
+      "lineament_density": 0.093,
+      "slope_deg": 0.8
+    }
+  },
+  "shap_top_features": [
+    {
+      "feature": "B02__contrast",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B02__mean",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B02__p10",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B02__p90",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B02__std",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B03__contrast",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B03__mean",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B03__p10",
+      "importance": 0.0154
+    }
+  ],
+  "model_used": "Stacking Ensemble (Recommended)",
+  "dataset_version": "d6-manganese-ai-v2.0",
+  "downloads": {
+    "geojson": "/v1/manganese/prediction/PRED_20261120_081419_c53fdc/targets.geojson",
+    "csv": "/v1/manganese/prediction/PRED_20261120_081419_c53fdc/summary.csv",
+    "json": "/v1/manganese/prediction/PRED_20261120_081419_c53fdc"
+  },
+  "created_at": "2026-11-20T08:14:19.887439+00:00"
+}

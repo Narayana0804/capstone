@@ -1,0 +1,2 @@
+prediction_id,site_name,lat,lon,status,calibrated_probability,verdict,estimated_grade_range,geology_lithology,lithology_lr,novelty_score,model_used
+PRED_20261120_070445_7fef72,odisha,22.1849,85.4293,POTENTIAL_MANGANESE,0.9524897806672414,Potential Manganese Mineralization Detected – Spectral absorption and geological indicators strongly resemble verified manganese-bearing ground.,35–50 % Mn (High-grade oxide zone characteristic),metamorphic,0.8474677854360204,0.0,Stacking Ensemble (Recommended)

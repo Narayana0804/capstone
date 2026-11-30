@@ -1,0 +1,2 @@
+prediction_id,site_name,lat,lon,status,calibrated_probability,verdict,estimated_grade_range,geology_lithology,lithology_lr,novelty_score,model_used
+PRED_20261120_091040_b23d2c,railwaytrack,28.6744,77.203,LOW_PROSPECTIVITY,0.27259654844356557,Low Prospectivity – Surface and geological signatures are consistent with barren country rock or unmineralized terrain.,<15 % Mn (Background crustal concentration),sedimentary,0.747254359490275,0.0769,Stacking Ensemble (Recommended)

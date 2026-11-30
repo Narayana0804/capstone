@@ -1,0 +1,2 @@
+prediction_id,site_name,lat,lon,status,calibrated_probability,verdict,estimated_grade_range,geology_lithology,lithology_lr,novelty_score,model_used
+PRED_20261120_081415_12ad8d,badkagaon,25.8821,77.959,LOW_PROSPECTIVITY,0.1974090482133339,Low Prospectivity – Surface and geological signatures are consistent with barren country rock or unmineralized terrain.,<15 % Mn (Background crustal concentration),plutonic,0.8024557602022391,0.0769,Stacking Ensemble (Recommended)

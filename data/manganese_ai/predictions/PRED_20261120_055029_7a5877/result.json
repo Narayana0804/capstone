@@ -1,0 +1,116 @@
+{
+  "prediction_id": "PRED_20261120_055029_7a5877",
+  "site_name": "Thar Desert",
+  "lat": 26.95,
+  "lon": 70.85,
+  "radius_km": 1.5,
+  "status": "UNCERTAIN",
+  "calibrated_probability": 0.501,
+  "verdict": "Uncertain / Insufficient Evidence \u2013 Conflicting spectral or geological signals detected. Field inspection required.",
+  "confidence": 0.5,
+  "estimated_grade_range": "15\u201325 % Mn (Low-grade or disseminated manganiferous rock)",
+  "geology_formation": "Mapped lithology: sedimentary (Macrostrat world geological units)",
+  "lithology_class": "sedimentary",
+  "lithology_favorability_lr": 0.75,
+  "targets": [
+    {
+      "target_id": "PRED_20261120_055029_7a5877_U01",
+      "lat": 26.95,
+      "lon": 70.85,
+      "priority": "UNCERTAIN",
+      "probability": 0.501,
+      "area_ha": 176.7,
+      "evidence_summary": "Mixed spectral and lithological evidence. Needs geochemical sampling."
+    }
+  ],
+  "area_statistics": {
+    "high_priority_pct": 5.0,
+    "moderate_priority_pct": 20.0,
+    "low_priority_pct": 35.0,
+    "uncertain_pct": 40.0
+  },
+  "spectral_evidence": [
+    "Elevated ferric iron ratio (1.92): strong Fe3+ oxide supergene association",
+    "Positive dark-oxide index (0.064): diagnostic visible-SWIR absorption slope",
+    "High bare-soil index (0.20): unmasked mineralized rock outcrop",
+    "Positive CEM matched-filter detection (2.053): target ore response exceeds background"
+  ],
+  "geological_evidence": [
+    "Terrain and rock units within neutral exploration parameters"
+  ],
+  "disagreeing_evidence": [],
+  "novelty_score": 0.1493,
+  "out_of_distribution": false,
+  "ood_warning": null,
+  "step_scores": {
+    "step1_band_ratios": {
+      "albedo": 0.3171,
+      "ferric_iron": 1.923,
+      "oxide_dark_index": 0.0638,
+      "clay_hydroxyl": 1.106,
+      "bare_soil_index": 0.201
+    },
+    "step2_pca_loadings": {
+      "pca_comp_1": 0.953,
+      "pca_comp_2": 0.131,
+      "pca_comp_3": 0.112
+    },
+    "step3_sam_endmembers": {
+      "braunite_ore_similarity": 0.8613,
+      "braunite_ore_angle_deg": 12.48,
+      "pyrolusite_similarity": 0.8736,
+      "manganite_similarity": 0.8557
+    },
+    "step4_cem_matched_filter": {
+      "cem_detection_score": 2.0532
+    },
+    "step5_geology_structure": {
+      "lithology_class": "sedimentary",
+      "likelihood_ratio": 0.75,
+      "lineament_density": 0.11,
+      "slope_deg": 1.3
+    }
+  },
+  "shap_top_features": [
+    {
+      "feature": "geo_lithology_lr",
+      "importance": 0.2187
+    },
+    {
+      "feature": "geo_log_lr",
+      "importance": 0.2146
+    },
+    {
+      "feature": "roughness_m",
+      "importance": 0.03
+    },
+    {
+      "feature": "slope_deg",
+      "importance": 0.0256
+    },
+    {
+      "feature": "pca_comp_4",
+      "importance": 0.0145
+    },
+    {
+      "feature": "tpi_m",
+      "importance": 0.0123
+    },
+    {
+      "feature": "mn_dark_index",
+      "importance": 0.0121
+    },
+    {
+      "feature": "B02__p10",
+      "importance": 0.0117
+    }
+  ],
+  "model_used": "Random Forest",
+  "dataset_version": "d6-manganese-ai-v2.0",
+  "downloads": {
+    "geojson": "/v1/manganese/prediction/PRED_20261120_055029_7a5877/targets.geojson",
+    "csv": "/v1/manganese/prediction/PRED_20261120_055029_7a5877/summary.csv",
+    "json": "/v1/manganese/prediction/PRED_20261120_055029_7a5877"
+  },
+  "created_at": "2026-11-20T05:50:30.381247+00:00"
+}

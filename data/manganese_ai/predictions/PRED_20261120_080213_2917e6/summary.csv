@@ -1,0 +1,2 @@
+prediction_id,site_name,lat,lon,status,calibrated_probability,verdict,estimated_grade_range,geology_lithology,lithology_lr,novelty_score,model_used
+PRED_20261120_080213_2917e6,badkagaon,25.8821,77.959,UNCERTAIN,0.1974090482133339,Uncertain / Surface Masked – Dense vegetative cover (NDVI = 0.48) obscures bedrock mineral outcrop from optical satellite sensors. Field exploration required.,<15 % Mn (Background crustal concentration),plutonic,0.8024557602022391,0.0769,Stacking Ensemble (Recommended)

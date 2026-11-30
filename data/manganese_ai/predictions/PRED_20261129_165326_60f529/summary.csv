@@ -1,0 +1,2 @@
+prediction_id,site_name,lat,lon,status,calibrated_probability,verdict,estimated_grade_range,geology_lithology,lithology_lr,novelty_score,model_used
+PRED_20261129_165326_60f529,"Location (31.2550°N, 75.7000°E)",31.255,75.7,LOW_PROSPECTIVITY,0.12235176744759799,Low Prospectivity – Surface and geological signatures are consistent with barren country rock or unmineralized terrain.,<15 % Mn (Background crustal concentration),sedimentary,0.747254359490275,0.0769,Stacking Ensemble (Recommended)

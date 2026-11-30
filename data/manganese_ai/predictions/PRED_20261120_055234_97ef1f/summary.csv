@@ -1,0 +1,2 @@
+prediction_id,site_name,lat,lon,status,calibrated_probability,verdict,estimated_grade_range,geology_lithology,lithology_lr,novelty_score,model_used
+PRED_20261120_055234_97ef1f,"Location (26.9500°N, 70.8500°E)",26.95,70.85,LOW_PROSPECTIVITY,0.1788627547899738,Low Prospectivity – Surface and geological signatures are consistent with barren country rock or unmineralized terrain.,<15 % Mn (Background crustal concentration),sedimentary,0.747254359490275,0.1493,Logistic Regression

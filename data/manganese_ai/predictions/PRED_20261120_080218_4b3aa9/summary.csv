@@ -1,0 +1,2 @@
+prediction_id,site_name,lat,lon,status,calibrated_probability,verdict,estimated_grade_range,geology_lithology,lithology_lr,novelty_score,model_used
+PRED_20261120_080218_4b3aa9,odisha1,22.6254,85.5124,UNCERTAIN,0.2764158543995722,Uncertain / Surface Masked – Dense vegetative cover (NDVI = 0.63) obscures bedrock mineral outcrop from optical satellite sensors. Field exploration required.,<15 % Mn (Background crustal concentration),sedimentary+volcanic,1.7951039570757878,0.0769,Stacking Ensemble (Recommended)

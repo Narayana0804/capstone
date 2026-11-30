@@ -1,0 +1,22 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.2324,
+          18.126
+        ]
+      },
+      "properties": {
+        "target_id": "PRED_20261120_081422_9b7ffa_U01",
+        "priority": "UNCERTAIN",
+        "probability": 0.35,
+        "area_ha": 706.9,
+        "evidence": "Mixed spectral and lithological evidence. Needs geochemical sampling."
+      }
+    }
+  ]
+}

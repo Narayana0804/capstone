@@ -1,0 +1,113 @@
+{
+  "prediction_id": "PRED_20261129_162824_8a5b66",
+  "site_name": "nichroli",
+  "lat": 25.6504,
+  "lon": 78.3984,
+  "radius_km": 3.0,
+  "status": "UNCERTAIN",
+  "calibrated_probability": 0.1904,
+  "verdict": "Uncertain / Surface Masked \u2013 Dense vegetative cover (NDVI = 0.71) obscures bedrock mineral outcrop from optical satellite sensors. Field exploration required.",
+  "confidence": 0.45,
+  "estimated_grade_range": "<15 % Mn (Background crustal concentration)",
+  "geology_formation": "Mapped lithology: plutonic (Macrostrat world geological units)",
+  "lithology_class": "plutonic",
+  "lithology_favorability_lr": 0.8,
+  "targets": [
+    {
+      "target_id": "PRED_20261129_162824_8a5b66_U01",
+      "lat": 25.6504,
+      "lon": 78.3984,
+      "priority": "UNCERTAIN",
+      "probability": 0.1904,
+      "area_ha": 706.9,
+      "evidence_summary": "Mixed spectral and lithological evidence. Needs geochemical sampling."
+    }
+  ],
+  "area_statistics": {
+    "high_priority_pct": 5.0,
+    "moderate_priority_pct": 20.0,
+    "low_priority_pct": 35.0,
+    "uncertain_pct": 40.0
+  },
+  "spectral_evidence": [
+    "Multi-band spectral envelope matches trained baseline"
+  ],
+  "geological_evidence": [
+    "Terrain and rock units within neutral exploration parameters"
+  ],
+  "disagreeing_evidence": [],
+  "novelty_score": 0.1231,
+  "out_of_distribution": false,
+  "ood_warning": null,
+  "step_scores": {
+    "step1_band_ratios": {
+      "albedo": 0.124,
+      "ferric_iron": 1.159,
+      "oxide_dark_index": 0.1921,
+      "clay_hydroxyl": 1.624,
+      "bare_soil_index": -0.209
+    },
+    "step2_pca_loadings": {
+      "pca_comp_1": 0.361,
+      "pca_comp_2": 0.5,
+      "pca_comp_3": 0.168
+    },
+    "step3_sam_endmembers": {
+      "braunite_ore_similarity": 0.8121,
+      "braunite_ore_angle_deg": 16.91,
+      "pyrolusite_similarity": 0.7944,
+      "manganite_similarity": 0.8143
+    },
+    "step4_cem_matched_filter": {
+      "cem_detection_score": 0.8886
+    },
+    "step5_geology_structure": {
+      "lithology_class": "plutonic",
+      "likelihood_ratio": 0.8,
+      "lineament_density": 0.063,
+      "slope_deg": 1.7
+    }
+  },
+  "shap_top_features": [
+    {
+      "feature": "B02__contrast",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B02__mean",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B02__p10",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B02__p90",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B02__std",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B03__contrast",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B03__mean",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B03__p10",
+      "importance": 0.0154
+    }
+  ],
+  "model_used": "Stacking Ensemble (Recommended)",
+  "dataset_version": "d6-manganese-ai-v2.0",
+  "downloads": {
+    "geojson": "/v1/manganese/prediction/PRED_20261129_162824_8a5b66/targets.geojson",
+    "csv": "/v1/manganese/prediction/PRED_20261129_162824_8a5b66/summary.csv",
+    "json": "/v1/manganese/prediction/PRED_20261129_162824_8a5b66"
+  },
+  "created_at": "2026-11-29T16:28:25.044222+00:00"
+}

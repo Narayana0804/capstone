@@ -1,0 +1,2 @@
+prediction_id,site_name,lat,lon,status,calibrated_probability,verdict,estimated_grade_range,geology_lithology,lithology_lr,novelty_score,model_used
+PRED_20261120_055253_9d0251,"Location (30.9000°N, 75.8500°E)",30.9,75.85,UNCERTAIN,0.37296001319707306,Uncertain / Insufficient Evidence – Conflicting spectral or geological signals detected. Field inspection required.,<15 % Mn (Background crustal concentration),sedimentary,0.747254359490275,0.0,Support Vector Machine (SVM)

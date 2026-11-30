@@ -1,0 +1,2 @@
+prediction_id,site_name,lat,lon,status,calibrated_probability,verdict,estimated_grade_range,geology_lithology,lithology_lr,novelty_score,model_used
+PRED_20261120_080219_0f7741,Tirodi test package,21.6828,79.7503,UNCERTAIN,0.35,Uncertain / Surface Masked – Dense vegetative cover (NDVI = 0.42) obscures bedrock mineral outcrop from optical satellite sensors. Field exploration required.,<15 % Mn (Background crustal concentration),sedimentary+volcanic,1.7951039570757878,0.0769,Stacking Ensemble (Recommended)

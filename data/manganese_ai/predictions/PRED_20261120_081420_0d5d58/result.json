@@ -1,0 +1,114 @@
+{
+  "prediction_id": "PRED_20261120_081420_0d5d58",
+  "site_name": "odisha1",
+  "lat": 22.6254,
+  "lon": 85.5124,
+  "radius_km": 3.0,
+  "status": "UNCERTAIN",
+  "calibrated_probability": 0.2764,
+  "verdict": "Uncertain / Surface Masked \u2013 Dense vegetative cover (NDVI = 0.63) obscures bedrock mineral outcrop from optical satellite sensors. Field exploration required.",
+  "confidence": 0.45,
+  "estimated_grade_range": "<15 % Mn (Background crustal concentration)",
+  "geology_formation": "Mapped lithology: sedimentary+volcanic (Macrostrat world geological units)",
+  "lithology_class": "sedimentary+volcanic",
+  "lithology_favorability_lr": 1.8,
+  "targets": [
+    {
+      "target_id": "PRED_20261120_081420_0d5d58_U01",
+      "lat": 22.6254,
+      "lon": 85.5124,
+      "priority": "UNCERTAIN",
+      "probability": 0.2764,
+      "area_ha": 706.9,
+      "evidence_summary": "Mixed spectral and lithological evidence. Needs geochemical sampling."
+    }
+  ],
+  "area_statistics": {
+    "high_priority_pct": 5.0,
+    "moderate_priority_pct": 20.0,
+    "low_priority_pct": 35.0,
+    "uncertain_pct": 40.0
+  },
+  "spectral_evidence": [
+    "Multi-band spectral envelope matches trained baseline"
+  ],
+  "geological_evidence": [
+    "Elevated lineament density (0.28): prominent fault/fracture structural control",
+    "Ridge-forming topography (slope 10.0\u00b0): resistant manganiferous gondite strike ridge"
+  ],
+  "disagreeing_evidence": [],
+  "novelty_score": 0.0769,
+  "out_of_distribution": false,
+  "ood_warning": null,
+  "step_scores": {
+    "step1_band_ratios": {
+      "albedo": 0.1309,
+      "ferric_iron": 1.693,
+      "oxide_dark_index": 0.2659,
+      "clay_hydroxyl": 1.782,
+      "bare_soil_index": -0.112
+    },
+    "step2_pca_loadings": {
+      "pca_comp_1": 0.39,
+      "pca_comp_2": 0.456,
+      "pca_comp_3": 0.22
+    },
+    "step3_sam_endmembers": {
+      "braunite_ore_similarity": 0.855,
+      "braunite_ore_angle_deg": 13.05,
+      "pyrolusite_similarity": 0.8358,
+      "manganite_similarity": 0.8596
+    },
+    "step4_cem_matched_filter": {
+      "cem_detection_score": 0.9474
+    },
+    "step5_geology_structure": {
+      "lithology_class": "sedimentary+volcanic",
+      "likelihood_ratio": 1.8,
+      "lineament_density": 0.276,
+      "slope_deg": 10.0
+    }
+  },
+  "shap_top_features": [
+    {
+      "feature": "B02__contrast",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B02__mean",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B02__p10",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B02__p90",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B02__std",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B03__contrast",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B03__mean",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B03__p10",
+      "importance": 0.0154
+    }
+  ],
+  "model_used": "Stacking Ensemble (Recommended)",
+  "dataset_version": "d6-manganese-ai-v2.0",
+  "downloads": {
+    "geojson": "/v1/manganese/prediction/PRED_20261120_081420_0d5d58/targets.geojson",
+    "csv": "/v1/manganese/prediction/PRED_20261120_081420_0d5d58/summary.csv",
+    "json": "/v1/manganese/prediction/PRED_20261120_081420_0d5d58"
+  },
+  "created_at": "2026-11-20T08:14:20.877231+00:00"
+}

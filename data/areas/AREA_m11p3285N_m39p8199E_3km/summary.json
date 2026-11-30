@@ -1,0 +1,83 @@
+{
+  "area_id": "AREA_m11p3285N_m39p8199E_3km",
+  "name": "Candelaria",
+  "created_at": "2026-11-17T17:19:40.331139+00:00",
+  "centre": {
+    "lat": -11.3285,
+    "lon": -39.8199
+  },
+  "half_size_km": 3.0,
+  "grid": {
+    "crs": "EPSG:32724",
+    "width": 301,
+    "height": 301,
+    "resolution_m": 20.0,
+    "wgs84_bounds": [
+      -39.84755018392623,
+      -11.355812711122006,
+      -39.792232723288784,
+      -11.301221567711092
+    ]
+  },
+  "model_version": "d2-pu-ensemble-v2-no-abs-elevation",
+  "score_semantics": "percentile of the Bharweli reference score distribution (0-1); 0.97 = as high as Bharweli's top 3 %; model transfer, unvalidated",
+  "bharweli_reference": {
+    "target_threshold": 0.8982063719295765,
+    "known_working_mean_score": {
+      "surface_analogue": 0.9793392180778248,
+      "geologic_setting": 0.8636558658185508
+    },
+    "validation_verdict": "WEAK - does not generalise reliably between known workings; use as exploratory ranking only",
+    "best_mean_heldout_auc": {
+      "surface_analogue": 0.7125857791206122,
+      "geologic_setting": 0.5347356796783893
+    }
+  },
+  "results": {
+    "median_score": 0.7973506450653076,
+    "p99_score": 0.9831947088241577,
+    "fraction_above_bharweli_target_threshold": 0.2818401562896657,
+    "bharweli_fraction_above_threshold": 0.03,
+    "n_hotspots": 10,
+    "fraction_pixels_novel_ge3_features": 0.556505998830035,
+    "most_out_of_range_features": {
+      "bsi": 0.813511992141367,
+      "B11": 0.5904901711901634,
+      "B12": 0.5543316298937098,
+      "ferrous_iron": 0.37188331254621915,
+      "albedo": 0.2666526859526937,
+      "B05": 0.07704109226167481
+    }
+  },
+  "osm_quarries_found": 0,
+  "osm_manganese_workings_check": [],
+  "osm_error": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter",
+  "reliability": "VERY LOW - outside India. The model learned from one Indian deposit (Bharweli, Sausar belt); elsewhere it only measures similarity to that ground, and the satellite season it expects (Oct-Dec, post-monsoon) may not suit this place",
+  "how_much_manganese": "Not estimable from satellite data. Tonnage and grade need drillhole collar, survey and assay tables - upload them on the Resources page.",
+  "sources": [
+    {
+      "source_id": "SRC_COP_DEM_GLO30",
+      "provider": "Element84 Earth Search (AWS Open Data)",
+      "collection": "cop-dem-glo-30",
+      "window": null,
+      "n_items": 1
+    },
+    {
+      "source_id": "SRC_S2_L2A_Q4_2025",
+      "provider": "Element84 Earth Search (AWS Open Data)",
+      "collection": "sentinel-2-l2a",
+      "window": "2025-10-01/2025-12-31",
+      "n_items": 7
+    },
+    {
+      "source_id": "SRC_S1_RTC_Q4_2025",
+      "provider": "Microsoft Planetary Computer",
+      "collection": "sentinel-1-rtc",
+      "window": "2025-10-01/2025-12-31",
+      "n_items": 16
+    }
+  ],
+  "runtime_s": 66.7,
+  "input_mode": "public_archive",
+  "inside_training_country": false
+}

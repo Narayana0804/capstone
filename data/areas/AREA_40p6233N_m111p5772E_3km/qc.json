@@ -1,0 +1,50 @@
+{
+ "overall": "FAIL",
+ "n_fail": 2,
+ "checks": {
+  "s2_B02_range": {
+   "status": "PASS",
+   "detail": "median reflectance 0.051 (expected 0-0.6)"
+  },
+  "s2_B04_range": {
+   "status": "PASS",
+   "detail": "median reflectance 0.087 (expected 0-0.6)"
+  },
+  "s2_B08_range": {
+   "status": "PASS",
+   "detail": "median reflectance 0.197 (expected 0-0.6)"
+  },
+  "s2_B11_range": {
+   "status": "PASS",
+   "detail": "median reflectance 0.153 (expected 0-0.6)"
+  },
+  "s2_B12_range": {
+   "status": "PASS",
+   "detail": "median reflectance 0.104 (expected 0-0.6)"
+  },
+  "ndvi_plausible": {
+   "status": "PASS",
+   "detail": "median NDVI 0.39"
+  },
+  "s1_vv_range": {
+   "status": "PASS",
+   "detail": "median VV -9.2 dB (expected -30..5)"
+  },
+  "dem_range": {
+   "status": "PASS",
+   "detail": "median elevation 2778 m"
+  },
+  "all_layers_coverage_ge_99pct": {
+   "status": "PASS",
+   "detail": "lowest coverage 99.7% (B02)"
+  },
+  "ground_familiar_to_model": {
+   "status": "FAIL",
+   "detail": "48% of pixels have >=3 features outside the Bharweli range"
+  },
+  "geology_vectors_present": {
+   "status": "FAIL",
+   "detail": "no mapped lithology / fault layer for this area"
+  }
+ }
+}

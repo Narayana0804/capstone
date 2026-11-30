@@ -1,0 +1,2 @@
+prediction_id,site_name,lat,lon,status,calibrated_probability,verdict,estimated_grade_range,geology_lithology,lithology_lr,novelty_score,model_used
+PRED_20261120_060923_8f4e89,Bharweli Mine Area,21.848,80.226,POTENTIAL_MANGANESE,0.9228014259111939,Potential Manganese Mineralization Detected – Spectral absorption and geological indicators strongly resemble verified manganese-bearing ground.,35–50 % Mn (High-grade oxide zone characteristic),sedimentary+volcanic,1.7951039570757878,0.0,Stacking Ensemble (Recommended)

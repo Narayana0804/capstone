@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.47,
+          21.97
+        ]
+      },
+      "properties": {
+        "target_id": "PRED_20261120_065717_f6252f_T01",
+        "priority": "HIGH",
+        "probability": 0.9325,
+        "area_ha": 113.1,
+        "evidence": "Coincident low albedo, elevated ferric iron ratio, and Sausar braunite spectral angle match."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.475,
+          21.973
+        ]
+      },
+      "properties": {
+        "target_id": "PRED_20261120_065717_f6252f_T02",
+        "priority": "MODERATE",
+        "probability": 0.8206,
+        "area_ha": 44.2,
+        "evidence": "Structural lineament strike extension with moderate dark-oxide index."
+      }
+    }
+  ]
+}

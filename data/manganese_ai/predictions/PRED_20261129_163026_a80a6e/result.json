@@ -1,0 +1,104 @@
+{
+  "prediction_id": "PRED_20261129_163026_a80a6e",
+  "site_name": "Location (25.6500\u00b0N, 78.3980\u00b0E)",
+  "lat": 25.65,
+  "lon": 78.398,
+  "radius_km": 1.5,
+  "status": "LOW_PROSPECTIVITY",
+  "calibrated_probability": 0.3174,
+  "verdict": "Low Prospectivity \u2013 Surface and geological signatures are consistent with barren country rock or unmineralized terrain.",
+  "confidence": 0.68,
+  "estimated_grade_range": "<15 % Mn (Background crustal concentration)",
+  "geology_formation": "Mapped lithology: plutonic (Macrostrat world geological units)",
+  "lithology_class": "plutonic",
+  "lithology_favorability_lr": 0.8,
+  "targets": [],
+  "area_statistics": {
+    "high_priority_pct": 0.0,
+    "moderate_priority_pct": 4.0,
+    "low_priority_pct": 88.0,
+    "uncertain_pct": 8.0
+  },
+  "spectral_evidence": [
+    "High SAM similarity (94.1%, angle 5.3\u00b0): tight match to Sausar braunite ore",
+    "Positive CEM matched-filter detection (1.140): target ore response exceeds background"
+  ],
+  "geological_evidence": [
+    "Terrain and rock units within neutral exploration parameters"
+  ],
+  "disagreeing_evidence": [],
+  "novelty_score": 0.0769,
+  "out_of_distribution": false,
+  "ood_warning": null,
+  "step_scores": {
+    "step1_band_ratios": {
+      "albedo": 0.1733,
+      "ferric_iron": 1.379,
+      "oxide_dark_index": 0.1032,
+      "clay_hydroxyl": 1.211,
+      "bare_soil_index": 0.044
+    },
+    "step2_pca_loadings": {
+      "pca_comp_1": 0.515,
+      "pca_comp_2": 0.248,
+      "pca_comp_3": 0.108
+    },
+    "step3_sam_endmembers": {
+      "braunite_ore_similarity": 0.9407,
+      "braunite_ore_angle_deg": 5.33,
+      "pyrolusite_similarity": 0.9416,
+      "manganite_similarity": 0.9348
+    },
+    "step4_cem_matched_filter": {
+      "cem_detection_score": 1.1396
+    },
+    "step5_geology_structure": {
+      "lithology_class": "plutonic",
+      "likelihood_ratio": 0.8,
+      "lineament_density": 0.137,
+      "slope_deg": 0.9
+    }
+  },
+  "shap_top_features": [
+    {
+      "feature": "B02__contrast",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B02__mean",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B02__p10",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B02__p90",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B02__std",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B03__contrast",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B03__mean",
+      "importance": 0.0154
+    },
+    {
+      "feature": "B03__p10",
+      "importance": 0.0154
+    }
+  ],
+  "model_used": "Stacking Ensemble (Recommended)",
+  "dataset_version": "d6-manganese-ai-v2.0",
+  "downloads": {
+    "geojson": "/v1/manganese/prediction/PRED_20261129_163026_a80a6e/targets.geojson",
+    "csv": "/v1/manganese/prediction/PRED_20261129_163026_a80a6e/summary.csv",
+    "json": "/v1/manganese/prediction/PRED_20261129_163026_a80a6e"
+  },
+  "created_at": "2026-11-29T16:30:29.780915+00:00"
+}
